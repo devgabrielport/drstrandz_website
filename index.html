@@ -755,7 +755,7 @@ img, iframe, svg{ max-width:100%; }
         </div>
       </div>
 
-      <form class="consult-form reveal" id="consultForm">
+      <form class="consult-form reveal" id="consultForm" action="https://formspree.io/f/mlgqaagk" method="POST">
         <div class="form-row">
           <div class="field">
             <label for="fname">Full Name</label>
@@ -1017,20 +1017,45 @@ document.querySelectorAll('input[type=radio][data-target]').forEach(radio => {
   });
 });
 
-/* consultation form submit -> mailto fallback (no backend attached) */
+/* consultation form submit -> Formspree (AJAX, stays on page) */
 const consultForm = document.getElementById('consultForm');
 const formSuccess = document.getElementById('formSuccess');
+const formSubmitBtn = consultForm.querySelector('.form-submit .btn');
 consultForm.addEventListener('submit', function(e){
   e.preventDefault();
   const fd = new FormData(consultForm);
-  const lines = [];
-  for (const [key, val] of fd.entries()){
-    if(val) lines.push(`${key}: ${val}`);
-  }
-  const subject = encodeURIComponent('New Scalp Detox Consultation Form - ' + (fd.get('Name')||''));
-  const body = encodeURIComponent(lines.join('\n'));
-  window.location.href = `mailto:Drstrandz@gmail.com?subject=${subject}&body=${body}`;
-  formSuccess.classList.add('show');
+  formSubmitBtn.disabled = true;
+  formSubmitBtn.textContent = 'Sending...';
+  fetch(consultForm.action, {
+    method: 'POST',
+    body: fd,
+    headers: { 'Accept': 'application/json' }
+  })
+  .then(response => {
+    if (response.ok) {
+      formSuccess.textContent = "Thank you — your consultation form has been sent. We'll follow up to confirm your appointment shortly.";
+      formSuccess.classList.add('show');
+      consultForm.reset();
+      document.querySelectorAll('.conditional.show').forEach(c => c.classList.remove('show'));
+    } else {
+      response.json().then(data => {
+        formSuccess.textContent = (data && data.errors) ? data.errors.map(e => e.message).join(', ') : 'Something went wrong sending your form. Please call us instead at (800) 914-2099.';
+        formSuccess.style.borderColor = 'var(--ember)';
+        formSuccess.style.color = '#f3b8bf';
+        formSuccess.classList.add('show');
+      });
+    }
+  })
+  .catch(() => {
+    formSuccess.textContent = 'Something went wrong sending your form. Please call us instead at (800) 914-2099.';
+    formSuccess.style.borderColor = 'var(--ember)';
+    formSuccess.style.color = '#f3b8bf';
+    formSuccess.classList.add('show');
+  })
+  .finally(() => {
+    formSubmitBtn.disabled = false;
+    formSubmitBtn.textContent = 'Submit Consultation Form';
+  });
 });
 </script>
 

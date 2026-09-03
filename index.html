@@ -253,6 +253,30 @@ section{ position:relative; padding:120px 0; }
   .service-medallion{ width:100px; height:100px; justify-self:start; order:-1; }
 }
 
+/* ============ SERVICE MENU / PRICING ============ */
+.menu-section{ background:var(--obsidian); }
+.menu-list{ display:flex; flex-direction:column; gap:0; border-top:1px solid var(--hairline); }
+.menu-row{
+  display:grid; grid-template-columns:1fr 150px 110px; gap:24px; align-items:center;
+  padding:28px 0; border-bottom:1px solid var(--hairline);
+  transition:background .3s ease;
+}
+.menu-row:hover{ background:rgba(212,175,106,0.035); }
+.menu-info h3{ font-size:21px; color:var(--cream); font-weight:600; margin-bottom:6px; }
+.menu-info p{ color:var(--muted); font-size:14px; max-width:520px; }
+.menu-note{ display:block; color:var(--gold-light); font-size:12px; letter-spacing:0.04em; margin-top:6px; }
+.menu-meta{ display:flex; flex-direction:column; align-items:flex-end; gap:4px; text-align:right; }
+.menu-price{ font-family:'Cormorant Garamond',serif; font-size:22px; color:var(--gold); font-weight:600; }
+.menu-duration{ font-size:12px; color:var(--muted); letter-spacing:0.06em; text-transform:uppercase; }
+.menu-select{ justify-self:end; }
+.menu-cta{ margin-top:48px; text-align:center; }
+
+@media (max-width:860px){
+  .menu-row{ grid-template-columns:1fr; text-align:left; gap:14px; padding:24px 0; }
+  .menu-meta{ flex-direction:row; align-items:baseline; gap:10px; text-align:left; }
+  .menu-select{ justify-self:start; }
+}
+
 /* ============ ABOUT / CREDIBILITY ============ */
 .about{ }
 .about-grid{ display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:start; }
@@ -483,6 +507,7 @@ img, iframe, svg{ max-width:100%; }
     </a>
     <nav class="links">
       <a href="#services">Treatment</a>
+      <a href="#menu">Menu &amp; Pricing</a>
       <a href="#about">Credentials</a>
       <a href="#reviews">Reviews</a>
       <a href="#booking">Booking</a>
@@ -503,6 +528,7 @@ img, iframe, svg{ max-width:100%; }
 <div class="mobile-drawer" id="mobileDrawer">
   <button class="close-drawer" id="closeDrawer" aria-label="Close menu">&times;</button>
   <a href="#services">Treatment</a>
+  <a href="#menu">Menu &amp; Pricing</a>
   <a href="#about">Credentials</a>
   <a href="#reviews">Reviews</a>
   <a href="#booking">Booking</a>
@@ -713,6 +739,138 @@ img, iframe, svg{ max-width:100%; }
             <div class="badge-sub">Microscope + laser + HF</div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE MENU / PRICING ============ -->
+  <section id="menu" class="menu-section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Book a Service</span>
+        <h2>Our full <span class="script gold-text">service menu</span></h2>
+        <p>Every service below can be booked directly online. Select a treatment to check availability and reserve your spot.</p>
+      </div>
+
+      <div class="menu-list">
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Consultation</h3>
+            <p>Expert consultation tailored to your needs, providing personalized advice and actionable solutions for your success.</p>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$0</span>
+            <span class="menu-duration">15 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Microscope Analysis</h3>
+            <p>Delve into the unseen with our advanced microscope analysis, revealing intricate details of the hair follicles.</p>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$55</span>
+            <span class="menu-duration">25 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Head Spa</h3>
+            <p>Indulge in a rejuvenating head spa experience — relax, unwind, and treat your scalp and hair to some pampering.</p>
+            <span class="menu-note">$15 deposit required</span>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$99</span>
+            <span class="menu-duration">60 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Scalp Detox</h3>
+            <p>Experience the ultimate scalp rejuvenation with our detox treatment, promoting healthy hair growth and rejuvenated scalp health.</p>
+            <span class="menu-note">$15 deposit required for new clients</span>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$95</span>
+            <span class="menu-duration">60 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Protein Treatment</h3>
+            <p>Revitalize your hair with our nourishing Protein Treatment, designed to strengthen and repair damaged strands for healthier, more resilient hair.</p>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$35</span>
+            <span class="menu-duration">30 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Blow Dry</h3>
+            <p>Experience a luxurious blowout for sleek, voluminous hair that lasts — the perfect finishing touch to any style.</p>
+            <span class="menu-note">$15 deposit required for new clients</span>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$35+</span>
+            <span class="menu-duration">30 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Trim</h3>
+            <p>A precision trim designed to enhance your current style or shape your hair for a fresh new look.</p>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$20</span>
+            <span class="menu-duration">15 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Flat Iron</h3>
+            <p>Sleek, smooth, and perfectly styled hair using our professional flat iron service for a stunning, long-lasting finish.</p>
+            <span class="menu-note">$15 deposit required for new clients</span>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$65+</span>
+            <span class="menu-duration">120 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+        <div class="menu-row reveal">
+          <div class="menu-info">
+            <h3>Two Strand Twist</h3>
+            <p>Beautifully defined curls and waves with our Two Strand Twist service for a versatile, effortless look.</p>
+            <span class="menu-note">$15 deposit required for new clients</span>
+          </div>
+          <div class="menu-meta">
+            <span class="menu-price">$75+</span>
+            <span class="menu-duration">120 min</span>
+          </div>
+          <a href="https://drstrandz1.glossgenius.com/services" target="_blank" rel="noopener" class="btn btn-sm menu-select">Select</a>
+        </div>
+
+      </div>
+
+      <div class="menu-cta reveal">
+        <a href="https://drstrandz1.glossgenius.com/book" target="_blank" rel="noopener" class="btn btn-solid">View Full Menu &amp; Book</a>
       </div>
     </div>
   </section>
@@ -947,6 +1105,7 @@ img, iframe, svg{ max-width:100%; }
       <div class="footer-col">
         <h5>Explore</h5>
         <a href="#services">Treatment</a>
+        <a href="#menu">Menu &amp; Pricing</a>
         <a href="#about">Credentials</a>
         <a href="#reviews">Reviews</a>
         <a href="#faq">FAQ</a>

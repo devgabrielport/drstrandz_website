@@ -484,7 +484,8 @@ img, iframe, svg{ max-width:100%; }
 .spot .glass{position:relative;z-index:2;margin:40px;max-width:480px;padding:32px;border-radius:20px;background:rgba(30,24,16,.58);backdrop-filter:blur(14px);border:1px solid var(--hairline)}
 .spot h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;color:var(--cream);margin:8px 0 12px}
 .spot p{color:var(--pewter);margin-bottom:22px}
-.faqw{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faqw{display:block;max-width:880px;margin:0 auto}
+.faqw .hd{text-align:center}
 .faqw img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--hairline);position:sticky;top:110px}
 details{border:1px solid var(--hairline);border-radius:40px;margin-bottom:12px;background:rgba(255,255,255,.015)}
 details[open]{background:var(--panel-2);border-radius:22px}
@@ -507,6 +508,15 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
 .cta2 .area{margin-top:26px;color:var(--muted);font-size:13.5px}
 @media(max-width:980px){.reels,.revs{grid-template-columns:repeat(2,1fr)}.faqw{grid-template-columns:1fr}.faqw img{position:static;aspect-ratio:4/5;max-height:560px}.know-row{grid-template-columns:1fr;gap:12px}.hs-glass{display:none}.hs-hero .in{padding:50px 26px 150px}.hs-chips{left:26px;right:26px}}
 @media(max-width:560px){.spot{min-height:760px;background-position:50% top}.hs-hero,.spot{margin:0 12px;border-radius:20px}.hs-hero{min-height:620px}.spot .glass{margin:18px;padding:24px}details p{padding-left:26px}.hs-sec{padding:76px 0}}
+@media(max-width:760px){
+.revs{display:flex;position:relative;gap:14px;padding:2px 0 4px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.revs::-webkit-scrollbar{display:none}
+.revs .rv{flex:0 0 100%;scroll-snap-align:start;min-height:230px}
+.revs-dots{display:flex;justify-content:center;gap:8px;margin-top:20px}
+.revs-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(212,175,106,.3);transition:.3s}
+.revs-dots button.on{width:24px;border-radius:99px;background:var(--gold)}
+}
+@media(min-width:761px){.revs-dots{display:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Drstrandz", "image": "https://drstrandz.com/logo.jpg", "url": "https://drstrandz.com/", "telephone": "+1-800-914-2099", "email": "Drstrandz@gmail.com", "priceRange": "$$", "description": "Scalp detox and trichology-informed treatment featuring microscope scalp analysis, red light laser, high frequency therapy, scalp massage and customized scalp treatment.", "address": {"@type": "PostalAddress", "streetAddress": "4807 Highway 6, Tuscany Village Salon Suites", "addressLocality": "Missouri City", "addressRegion": "TX", "postalCode": "77459", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/drstrandz", "https://www.facebook.com/drstrandz"], "@id": "https://drstrandz.com/#business"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Head Spa", "serviceType": "Head spa, scalp analysis, deep cleanse and scalp massage", "provider": {"@id": "https://drstrandz.com/#business"}, "areaServed": ["Missouri City, TX", "Sugar Land, TX", "Stafford, TX", "Pearland, TX", "Houston, TX"], "url": "https://drstrandz.com/head-spa.html", "description": "Head spa in Missouri City, TX: scalp analysis, deep cleanse and a relaxing scalp massage in a private suite."}</script>
@@ -586,8 +596,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
 </div></section>
 
 <section class="hs-sec"><div class="wrap faqw">
-  <img src="assets/head-spa-faq-room.jpg" alt="Drstrandz Head Spa, The Healing Room: a stylist talking with a client in the Missouri City suite" loading="lazy">
-  <div><span class="eyebrow">Head spa FAQ</span><h2>People also ask</h2><div style="margin-top:30px"><details open><summary><i>/01</i>What is a head spa and what does it involve?</summary><p>A head spa is a scalp-focused treatment that goes well beyond a regular wash. At Drstrandz in Missouri City, TX, a session starts with a close look at your scalp, followed by deep cleansing and a long, relaxing scalp massage, finished with a rinse.</p></details><details><summary><i>/02</i>What are the benefits of a head spa?</summary><p>Most clients book a head spa to relax and unwind, to cleanse away product buildup and excess oil, and to treat the scalp to a long massage. It is a care and relaxation treatment, not a medical one. If you have hair loss or a scalp condition, see a doctor or dermatologist.</p></details><details><summary><i>/03</i>What are the different types of head spa treatments?</summary><p>Head spas range from a simple cleanse and massage to longer sessions that add scalp analysis, exfoliation, steam and extended neck and shoulder massage. Our Head Spa is a signature scalp analysis, cleanse and massage experience; Scalp Detox and Protein Treatment are available as separate services.</p></details><details><summary><i>/04</i>How long does a head spa treatment take?</summary><p>Head spa sessions typically run 60 to 90 minutes. Our Head Spa appointment is about 60 minutes.</p></details><details><summary><i>/05</i>How much does a head spa cost?</summary><p>Head spa pricing depends on the service and your needs. Select Head Spa on our booking page to see current pricing and available times for Missouri City.</p></details><details><summary><i>/06</i>Are head spas worth the money?</summary><p>If you want real scalp care and a deeply relaxing hour for yourself, many clients say yes. It is best seen as a self-care and scalp-hygiene treatment, and results vary from person to person.</p></details><details><summary><i>/07</i>What is the disadvantage of a hair spa?</summary><p>A head spa is not a cure for hair loss or scalp disease, and results vary. It also takes about an hour of your time. If you have open sores, severe irritation or sudden shedding, get it checked by a medical professional first.</p></details><details><summary><i>/08</i>Do they dry your hair at a head spa?</summary><p>A head spa focuses on scalp and hair care. If you want your hair styled afterward, Blow Dry is available as a separate service on our booking page.</p></details><details><summary><i>/09</i>Where can I find a head spa near me in Missouri City, TX?</summary><p>Drstrandz is a private suite at Tuscany Village Salon Suites, 4807 Highway 6, Missouri City, TX, serving Missouri City, Sugar Land, Stafford, Pearland and the Houston area.</p></details></div></div>
+  <div><div class="hd"><span class="eyebrow">Head spa FAQ</span><h2>People also ask</h2></div><div style="margin-top:34px"><details open><summary><i>/01</i>What is a head spa and what does it involve?</summary><p>A head spa is a scalp-focused treatment that goes well beyond a regular wash. At Drstrandz in Missouri City, TX, a session starts with a close look at your scalp, followed by deep cleansing and a long, relaxing scalp massage, finished with a rinse.</p></details><details><summary><i>/02</i>What are the benefits of a head spa?</summary><p>Most clients book a head spa to relax and unwind, to cleanse away product buildup and excess oil, and to treat the scalp to a long massage. It is a care and relaxation treatment, not a medical one. If you have hair loss or a scalp condition, see a doctor or dermatologist.</p></details><details><summary><i>/03</i>What are the different types of head spa treatments?</summary><p>Head spas range from a simple cleanse and massage to longer sessions that add scalp analysis, exfoliation, steam and extended neck and shoulder massage. Our Head Spa is a signature scalp analysis, cleanse and massage experience; Scalp Detox and Protein Treatment are available as separate services.</p></details><details><summary><i>/04</i>How long does a head spa treatment take?</summary><p>Head spa sessions typically run 60 to 90 minutes. Our Head Spa appointment is about 60 minutes.</p></details><details><summary><i>/05</i>How much does a head spa cost?</summary><p>Head spa pricing depends on the service and your needs. Select Head Spa on our booking page to see current pricing and available times for Missouri City.</p></details><details><summary><i>/06</i>Are head spas worth the money?</summary><p>If you want real scalp care and a deeply relaxing hour for yourself, many clients say yes. It is best seen as a self-care and scalp-hygiene treatment, and results vary from person to person.</p></details><details><summary><i>/07</i>What is the disadvantage of a hair spa?</summary><p>A head spa is not a cure for hair loss or scalp disease, and results vary. It also takes about an hour of your time. If you have open sores, severe irritation or sudden shedding, get it checked by a medical professional first.</p></details><details><summary><i>/08</i>Do they dry your hair at a head spa?</summary><p>A head spa focuses on scalp and hair care. If you want your hair styled afterward, Blow Dry is available as a separate service on our booking page.</p></details><details><summary><i>/09</i>Where can I find a head spa near me in Missouri City, TX?</summary><p>Drstrandz is a private suite at Tuscany Village Salon Suites, 4807 Highway 6, Missouri City, TX, serving Missouri City, Sugar Land, Stafford, Pearland and the Houston area.</p></details></div></div>
 </div></section>
 
 <section class="hs-sec know"><div class="wrap">
@@ -597,7 +606,8 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
 
 <section class="hs-sec" id="reviews"><div class="wrap">
   <span class="eyebrow">Google reviews</span><h2>Loved by clients in Missouri City</h2>
-  <div class="revs" style="margin-top:40px"><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Amazing experience from start to finish. Anetra is very professional, a kind person and also reasonably priced. I will be coming again.”</p><cite>Velvet Glow Atelier<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Everything is amazing, from hair care, products, styling and customer service all top tier.”</p><cite>Joie Manor<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Great personality, genuine very very genuine person. I love that. We talked and had a good conversation and felt care for.”</p><cite>LuShaun AsmodeusTX<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Wonderful experience. Very professional!”</p><cite>Deshaun Parrett<small>Google review · 5 stars</small></cite></figure></div>
+  <div class="revs" id="revs" style="margin-top:40px"><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Amazing experience from start to finish. Anetra is very professional, a kind person and also reasonably priced. I will be coming again.”</p><cite>Velvet Glow Atelier<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Everything is amazing, from hair care, products, styling and customer service all top tier.”</p><cite>Joie Manor<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Great personality, genuine very very genuine person. I love that. We talked and had a good conversation and felt care for.”</p><cite>LuShaun AsmodeusTX<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Wonderful experience. Very professional!”</p><cite>Deshaun Parrett<small>Google review · 5 stars</small></cite></figure></div>
+  <div class="revs-dots" id="revsDots" aria-hidden="true"><button type="button" tabindex="-1" class="on"></button><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button></div>
   <div style="text-align:center;margin-top:44px"><a class="pill" href="https://www.google.com/search?q=drstrandz&oq=drstrandz&sourceid=chrome&ie=UTF-8#">Write Us a Review <i>★</i></a></div>
 </div></section>
 
@@ -647,7 +657,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
     </div>
     <div class="footer-bottom">
       <span>&copy; <span id="year"></span> Drstrandz LLC. All rights reserved.</span>
-      <span class="designer-credit">Designed by <a href="https://spetratech.netlify.app" target="_blank" rel="noopener">Spetratech</a></span>
+      <span class="designer-credit">Designed by <a href="https://spetratech.com" target="_blank" rel="noopener">Spetratech</a></span>
     </div>
   </div>
 </footer>
@@ -669,6 +679,22 @@ document.getElementById('next').onclick=()=>rail.scrollBy({left:360,behavior:'sm
 document.getElementById('prev').onclick=()=>rail.scrollBy({left:-360,behavior:'smooth'});
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.25});
 document.querySelectorAll('.reel video').forEach(v=>{v.muted=true;vio.observe(v)});
+
+// Reviews: one card per view on phones, auto-slides every 5s and loops
+(function(){
+  const track=document.getElementById('revs'); if(!track) return;
+  const cards=[...track.children], dots=[...document.querySelectorAll('#revsDots button')];
+  const mq=matchMedia('(max-width:760px)'), reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i=0, timer=null, visible=false;
+  const show=n=>{i=(n+cards.length)%cards.length; track.scrollTo({left:cards[i].offsetLeft,behavior:'smooth'}); dots.forEach((d,k)=>d.classList.toggle('on',k===i));};
+  const stop=()=>{clearInterval(timer);timer=null;};
+  const start=()=>{stop(); if(mq.matches&&!reduce&&visible) timer=setInterval(()=>show(i+1),5000);};
+  let t; track.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const k=Math.round(track.scrollLeft/(cards[0].offsetWidth+14)); if(k!==i){i=k;dots.forEach((d,j)=>d.classList.toggle('on',j===i));}},90);},{passive:true});
+  ['pointerdown','touchstart'].forEach(e=>track.addEventListener(e,stop,{passive:true}));
+  ['pointerup','touchend','pointercancel'].forEach(e=>track.addEventListener(e,()=>setTimeout(start,1500),{passive:true}));
+  new IntersectionObserver(es=>{visible=es[0].isIntersecting;start();},{threshold:.35}).observe(track);
+  mq.addEventListener('change',()=>{if(!mq.matches){track.scrollTo({left:0});i=0;dots.forEach((d,k)=>d.classList.toggle('on',k===0));}start();});
+})();
 </script>
 </body>
 </html>

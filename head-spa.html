@@ -16,9 +16,13 @@
 <style>
 /* ============ TOKENS ============ */
 :root{
-  --obsidian:#0B0908;
-  --panel:#161209;
-  --panel-2:#1E1810;
+  --obsidian:#06130e;
+  --emerald:#0f4a35;
+  --emerald-deep:#0a3324;
+  --leaf:#4fae7b;
+  --leaf-light:#9bdcb7;
+  --panel:#0b2017;
+  --panel-2:#112d20;
   --hairline: rgba(212,175,106,0.22);
   --gold-light:#F0D9A0;
   --gold:#D4AF6A;
@@ -81,11 +85,11 @@ h1,h2,h3,h4{font-family:'Cormorant Garamond', serif; font-weight:600; line-heigh
 /* ============ NAV ============ */
 header{
   position:fixed; top:0; left:0; right:0; z-index:100;
-  background:rgba(11,9,8,0.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  background:rgba(6,19,14,0.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
   border-bottom:1px solid transparent;
   transition:border-color .4s ease, background .4s ease;
 }
-header.scrolled{ border-bottom-color:var(--hairline); background:rgba(11,9,8,0.92); }
+header.scrolled{ border-bottom-color:var(--hairline); background:rgba(6,19,14,0.92); }
 .navbar{ display:flex; align-items:center; justify-content:space-between; padding:14px 32px; max-width:var(--maxw); margin:0 auto; }
 .brand{ display:flex; align-items:center; gap:12px; }
 .brand img{ height:40px; width:40px; object-fit:contain; }
@@ -155,10 +159,10 @@ nav.links a:hover::after{ width:100%; }
   box-shadow:0 40px 90px -30px rgba(0,0,0,0.7);
 }
 .hero-frame img{ width:100%; height:560px; object-fit:cover; filter:saturate(1.05) contrast(1.03); }
-.hero-frame::after{ content:''; position:absolute; inset:0; background:linear-gradient(200deg, transparent 40%, rgba(11,9,8,0.55) 100%); }
+.hero-frame::after{ content:''; position:absolute; inset:0; background:linear-gradient(200deg, transparent 40%, rgba(6,19,14,0.55) 100%); }
 .hero-tag{
   position:absolute; bottom:24px; left:24px; z-index:3;
-  background:rgba(11,9,8,0.78); backdrop-filter:blur(6px); border:1px solid var(--hairline);
+  background:rgba(6,19,14,0.78); backdrop-filter:blur(6px); border:1px solid var(--hairline);
   padding:14px 18px; border-radius:2px; max-width:230px;
 }
 .hero-tag .dot{ width:8px; height:8px; border-radius:50%; background:var(--ember); display:inline-block; margin-right:8px; box-shadow:0 0 12px var(--ember); animation:pulse-dot 2s infinite; }
@@ -362,7 +366,7 @@ footer{ background:var(--panel-2); border-top:1px solid var(--hairline); padding
 /* ============ STICKY MOBILE CTA ============ */
 .mobile-sticky{
   position:fixed; bottom:0; left:0; right:0; z-index:120; display:none;
-  background:rgba(11,9,8,0.95); backdrop-filter:blur(10px); border-top:1px solid var(--hairline);
+  background:rgba(6,19,14,0.95); backdrop-filter:blur(10px); border-top:1px solid var(--hairline);
   padding:12px 16px; gap:10px;
 }
 @media (max-width:640px){ .mobile-sticky{ display:flex; } body{ padding-bottom:66px; } }
@@ -439,9 +443,9 @@ img, iframe, svg{ max-width:100%; }
 
 .links a.active{color:var(--gold-light);}
 .hs{padding-top:96px}
-.hs-hero{position:relative;margin:0 20px;border-radius:26px;overflow:hidden;min-height:640px;display:flex;align-items:center;border:1px solid var(--hairline);background:#0b0908 url(assets/head-spa-hero.jpg) center/cover}
+.hs-hero{position:relative;margin:0 20px;border-radius:26px;overflow:hidden;min-height:640px;display:flex;align-items:center;border:1px solid var(--hairline);background:#06130e url(assets/head-spa-hero.jpg) center/cover}
 .hs-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hs-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,9,8,.92) 0%,rgba(11,9,8,.55) 55%,rgba(11,9,8,.25) 100%),linear-gradient(0deg,rgba(11,9,8,.85),transparent 40%)}
+.hs-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,19,14,.92) 0%,rgba(6,19,14,.55) 55%,rgba(6,19,14,.25) 100%),linear-gradient(0deg,rgba(6,19,14,.85),transparent 40%)}
 .hs-hero .in{position:relative;z-index:2;width:100%;padding:70px 56px 120px}
 .hs-hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(64px,11vw,150px);line-height:.92;letter-spacing:-.02em;color:var(--cream)}
 .hs-hero h1 span{display:block;font-size:.32em;font-style:italic;color:var(--gold-light);letter-spacing:0;margin-top:14px}
@@ -449,11 +453,11 @@ img, iframe, svg{ max-width:100%; }
 .pill{display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 24px;border-radius:99px;border:1px solid var(--gold);color:var(--cream);font-size:13px;letter-spacing:.14em;text-transform:uppercase;transition:.3s}
 .pill i{width:38px;height:38px;border-radius:50%;background:var(--gold-grad);color:#1a1305;display:grid;place-items:center;font-style:normal;font-size:16px}
 .pill:hover{background:rgba(212,175,106,.12)}
-.hs-glass{position:absolute;z-index:2;right:44px;bottom:100px;width:300px;padding:22px 24px;border-radius:18px;background:rgba(30,24,16,.55);backdrop-filter:blur(14px);border:1px solid var(--hairline)}
+.hs-glass{position:absolute;z-index:2;right:44px;bottom:100px;width:300px;padding:22px 24px;border-radius:18px;background:rgba(14,40,28,.55);backdrop-filter:blur(14px);border:1px solid var(--hairline)}
 .hs-glass b{display:block;font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;color:var(--cream)}
 .hs-glass small{color:var(--gold-light);letter-spacing:.12em;text-transform:uppercase;font-size:11px}
 .hs-chips{position:absolute;z-index:2;left:56px;right:56px;bottom:34px;display:flex;gap:10px;flex-wrap:wrap}
-.hs-chips span{padding:9px 20px;border-radius:99px;border:1px solid var(--hairline);color:var(--pewter);font-size:13px;background:rgba(11,9,8,.4)}
+.hs-chips span{padding:9px 20px;border-radius:99px;border:1px solid var(--hairline);color:var(--pewter);font-size:13px;background:rgba(6,19,14,.4)}
 .hs-chips span:first-child{background:var(--cream);color:#1a1305}
 .hs-sec{padding:110px 0}
 .hs-sec h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,5vw,56px);line-height:1.05;color:var(--cream);margin:14px 0 16px}
@@ -480,8 +484,8 @@ img, iframe, svg{ max-width:100%; }
 .mq b{color:var(--gold);-webkit-text-stroke:0;margin:0 26px}
 @keyframes mq{to{transform:translateX(-50%)}}
 .spot{position:relative;margin:0 20px;border-radius:26px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;justify-content:flex-end;border:1px solid var(--hairline);background:#000 url(assets/head-spa-spotlight.jpg) center/cover}
-.spot::before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,9,8,.85),rgba(11,9,8,.06) 70%)}
-.spot .glass{position:relative;z-index:2;margin:40px;max-width:480px;padding:32px;border-radius:20px;background:rgba(30,24,16,.58);backdrop-filter:blur(14px);border:1px solid var(--hairline)}
+.spot::before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,19,14,.85),rgba(6,19,14,.06) 70%)}
+.spot .glass{position:relative;z-index:2;margin:40px;max-width:480px;padding:32px;border-radius:20px;background:rgba(14,40,28,.58);backdrop-filter:blur(14px);border:1px solid var(--hairline)}
 .spot h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;color:var(--cream);margin:8px 0 12px}
 .spot p{color:var(--pewter);margin-bottom:22px}
 .faqw{display:block;max-width:880px;margin:0 auto}
@@ -517,6 +521,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
 .revs-dots button.on{width:24px;border-radius:99px;background:var(--gold)}
 }
 @media(min-width:761px){.revs-dots{display:none}}
+body{background-image:radial-gradient(1100px 620px at 90% -6%,rgba(46,150,100,.22),transparent 62%),radial-gradient(900px 600px at -8% 38%,rgba(30,110,75,.16),transparent 60%);background-repeat:no-repeat;}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Drstrandz", "image": "https://drstrandz.com/logo.jpg", "url": "https://drstrandz.com/", "telephone": "+1-800-914-2099", "email": "Drstrandz@gmail.com", "priceRange": "$$", "description": "Scalp detox and trichology-informed treatment featuring microscope scalp analysis, red light laser, high frequency therapy, scalp massage and customized scalp treatment.", "address": {"@type": "PostalAddress", "streetAddress": "4807 Highway 6, Tuscany Village Salon Suites", "addressLocality": "Missouri City", "addressRegion": "TX", "postalCode": "77459", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/drstrandz", "https://www.facebook.com/drstrandz"], "@id": "https://drstrandz.com/#business"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Head Spa", "serviceType": "Head spa, scalp analysis, deep cleanse and scalp massage", "provider": {"@id": "https://drstrandz.com/#business"}, "areaServed": ["Missouri City, TX", "Sugar Land, TX", "Stafford, TX", "Pearland, TX", "Houston, TX"], "url": "https://drstrandz.com/head-spa.html", "description": "Head spa in Missouri City, TX: scalp analysis, deep cleanse and a relaxing scalp massage in a private suite."}</script>
@@ -534,6 +539,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
       <a href="index.html">Home</a>
       <a href="index.html#menu">Our Services</a>
       <a href="head-spa.html" class="active">Head Spa</a>
+      <a href="index.html#shop">Shop</a>
       <a href="#reviews">Reviews</a>
       <a href="index.html#consultation">Consultation</a>
     </nav>
@@ -552,6 +558,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
   <a href="index.html">Home</a>
   <a href="index.html#menu">Our Services</a>
   <a href="head-spa.html">Head Spa</a>
+      <a href="index.html#shop">Shop</a>
   <a href="#reviews">Reviews</a>
   <a href="index.html#consultation">Consultation</a>
   <a href="tel:+18009142099" class="btn btn-solid" style="margin-top:20px;">Call (800) 914-2099</a>
@@ -599,11 +606,6 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
   <div><div class="hd"><span class="eyebrow">Head spa FAQ</span><h2>People also ask</h2></div><div style="margin-top:34px"><details open><summary><i>/01</i>What is a head spa and what does it involve?</summary><p>A head spa is a scalp-focused treatment that goes well beyond a regular wash. At Drstrandz in Missouri City, TX, a session starts with a close look at your scalp, followed by deep cleansing and a long, relaxing scalp massage, finished with a rinse.</p></details><details><summary><i>/02</i>What are the benefits of a head spa?</summary><p>Most clients book a head spa to relax and unwind, to cleanse away product buildup and excess oil, and to treat the scalp to a long massage. It is a care and relaxation treatment, not a medical one. If you have hair loss or a scalp condition, see a doctor or dermatologist.</p></details><details><summary><i>/03</i>What are the different types of head spa treatments?</summary><p>Head spas range from a simple cleanse and massage to longer sessions that add scalp analysis, exfoliation, steam and extended neck and shoulder massage. Our Head Spa is a signature scalp analysis, cleanse and massage experience; Scalp Detox and Protein Treatment are available as separate services.</p></details><details><summary><i>/04</i>How long does a head spa treatment take?</summary><p>Head spa sessions typically run 60 to 90 minutes. Our Head Spa appointment is about 60 minutes.</p></details><details><summary><i>/05</i>How much does a head spa cost?</summary><p>Head spa pricing depends on the service and your needs. Select Head Spa on our booking page to see current pricing and available times for Missouri City.</p></details><details><summary><i>/06</i>Are head spas worth the money?</summary><p>If you want real scalp care and a deeply relaxing hour for yourself, many clients say yes. It is best seen as a self-care and scalp-hygiene treatment, and results vary from person to person.</p></details><details><summary><i>/07</i>What is the disadvantage of a hair spa?</summary><p>A head spa is not a cure for hair loss or scalp disease, and results vary. It also takes about an hour of your time. If you have open sores, severe irritation or sudden shedding, get it checked by a medical professional first.</p></details><details><summary><i>/08</i>Do they dry your hair at a head spa?</summary><p>A head spa focuses on scalp and hair care. If you want your hair styled afterward, Blow Dry is available as a separate service on our booking page.</p></details><details><summary><i>/09</i>Where can I find a head spa near me in Missouri City, TX?</summary><p>Drstrandz is a private suite at Tuscany Village Salon Suites, 4807 Highway 6, Missouri City, TX, serving Missouri City, Sugar Land, Stafford, Pearland and the Houston area.</p></details></div></div>
 </div></section>
 
-<section class="hs-sec know"><div class="wrap">
-  <span class="eyebrow">On Instagram</span><h2 style="margin-bottom:40px">See it in action</h2>
-  <div class="reels"><a class="reel reveal" href="https://www.instagram.com/reel/DYibNVpxMJy/" aria-label="Watch this reel on Instagram"><video src="assets/reels/reel-1.mp4" poster="assets/reels/reel-1.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></a><a class="reel reveal" href="https://www.instagram.com/reel/DeNYei6BGzt/" aria-label="Watch this reel on Instagram"><video src="assets/reels/reel-2.mp4" poster="assets/reels/reel-2.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></a><a class="reel reveal" href="https://www.instagram.com/reel/DerxYUhBnLS/" aria-label="Watch this reel on Instagram"><video src="assets/reels/reel-3.mp4" poster="assets/reels/reel-3.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></a><a class="reel reveal" href="https://www.instagram.com/reel/DfbLhEtRbHZ/" aria-label="Watch this reel on Instagram"><video src="assets/reels/reel-4.mp4" poster="assets/reels/reel-4.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></a></div>
-</div></section>
-
 <section class="hs-sec" id="reviews"><div class="wrap">
   <span class="eyebrow">Google reviews</span><h2>Loved by clients in Missouri City</h2>
   <div class="revs" id="revs" style="margin-top:40px"><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Amazing experience from start to finish. Anetra is very professional, a kind person and also reasonably priced. I will be coming again.”</p><cite>Velvet Glow Atelier<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Everything is amazing, from hair care, products, styling and customer service all top tier.”</p><cite>Joie Manor<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Great personality, genuine very very genuine person. I love that. We talked and had a good conversation and felt care for.”</p><cite>LuShaun AsmodeusTX<small>Google review · 5 stars</small></cite></figure><figure class="rv reveal"><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>“Wonderful experience. Very professional!”</p><cite>Deshaun Parrett<small>Google review · 5 stars</small></cite></figure></div>
@@ -635,6 +637,7 @@ details p{padding:0 26px 22px 62px;color:var(--muted);font-size:15px}
       <div class="footer-col">
         <h5>Explore</h5>
         <a href="head-spa.html">Head Spa</a>
+      <a href="index.html#shop">Shop</a>
         <a href="index.html#services">Treatment</a>
         <a href="index.html#menu">Our Services</a>
         <a href="index.html#about">Credentials</a>
@@ -677,8 +680,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const rail=document.getElementById('rail');
 document.getElementById('next').onclick=()=>rail.scrollBy({left:360,behavior:'smooth'});
 document.getElementById('prev').onclick=()=>rail.scrollBy({left:-360,behavior:'smooth'});
-const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.25});
-document.querySelectorAll('.reel video').forEach(v=>{v.muted=true;vio.observe(v)});
 
 // Reviews: one card per view on phones, auto-slides every 5s and loops
 (function(){

@@ -490,16 +490,16 @@ body{background-image:radial-gradient(1100px 620px at 90% -6%,rgba(46,150,100,.2
 /* ===== Shop ===== */
 .shop{padding:110px 0;background:var(--obsidian);}
 .shop-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:58px;align-items:center;}
-.shop-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1/1.04;display:grid;place-items:center;border:1px solid var(--hairline);background:radial-gradient(62% 52% at 50% 44%,rgba(125,210,160,.34),transparent 72%),linear-gradient(160deg,#17402f,#091a13 72%);}
-.shop-photo svg{height:74%;width:auto;filter:drop-shadow(0 34px 28px rgba(0,0,0,.55));}
-.shop-tag{position:absolute;top:22px;left:22px;padding:7px 15px;border-radius:99px;background:var(--gold-grad);color:#1a1305;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;}
-.shop-badges{position:absolute;left:22px;bottom:22px;display:flex;gap:8px;flex-wrap:wrap;}
+.shop-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1/1;display:grid;place-items:center;border:1px solid var(--hairline);background:radial-gradient(62% 52% at 50% 44%,rgba(125,210,160,.34),transparent 72%),linear-gradient(160deg,#17402f,#091a13 72%);}
+.shop-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.shop-tag{position:absolute;z-index:2;top:22px;left:22px;padding:7px 15px;border-radius:99px;background:var(--gold-grad);color:#1a1305;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;}
+.shop-badges{position:absolute;z-index:2;left:22px;bottom:22px;display:flex;gap:8px;flex-wrap:wrap;}
 .shop-badges span{padding:7px 14px;border-radius:99px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf-light);background:rgba(6,19,14,.6);border:1px solid rgba(155,220,183,.45);backdrop-filter:blur(8px);}
 .shop-info small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf);}
 .shop-info h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(36px,4.2vw,54px);line-height:1.02;color:var(--cream);margin:10px 0 8px;}
 .shop-sub{color:var(--muted);font-size:15px;}
 .shop-price{display:flex;align-items:baseline;gap:14px;margin:22px 0 18px;}
-.shop-price b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:56px;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.shop-price b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:56px;line-height:1;background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .shop-price s{color:var(--muted);font-size:21px;}
 .shop-lead{color:var(--pewter);font-size:16px;margin-bottom:20px;max-width:440px;}
 .shop-benefits{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-bottom:28px;}
@@ -512,8 +512,8 @@ body{background-image:radial-gradient(1100px 620px at 90% -6%,rgba(46,150,100,.2
 .shop-info summary::-webkit-details-marker{display:none}.shop-info summary::after{content:'+';color:var(--leaf);font-size:20px;line-height:1}
 .shop-info details[open] summary::after{content:'–'}
 .shop-info details p{color:var(--muted);font-size:14.5px;padding-top:10px;}
-@media (max-width:900px){.shop-grid{grid-template-columns:1fr;gap:34px;}.shop-photo{aspect-ratio:1/.96;}}
-@media (max-width:520px){.shop{padding:76px 0;}.shop-benefits{grid-template-columns:1fr;}.shop-photo svg{height:70%;}.shop-tag{top:16px;left:16px;font-size:10.5px;}.shop-badges{left:16px;bottom:16px;}}
+@media (max-width:900px){.shop-grid{grid-template-columns:1fr;gap:34px;}}
+@media (max-width:520px){.shop{padding:76px 0;}.shop-benefits{grid-template-columns:1fr;}.shop-tag{top:16px;left:16px;font-size:10.5px;}.shop-badges{left:16px;bottom:16px;}}
 
 /* ===== LIGHT THEME: white background + green accents ===== */
 :root{
@@ -953,24 +953,7 @@ nav.links a.active{color:var(--leaf);}
       <div class="shop-grid">
         <div class="shop-photo reveal">
           <span class="shop-tag">Black Friday special</span>
-          <svg viewBox="0 0 200 480" role="img" aria-label="Drstrandz Growth Scalp Refresher spray bottle illustration">
-            <defs><linearGradient id="amb" x1="0" x2="1"><stop offset="0" stop-color="#7a3f06"/><stop offset=".35" stop-color="#e29a2b"/><stop offset=".7" stop-color="#b9690f"/><stop offset="1" stop-color="#5c2e04"/></linearGradient></defs>
-            <rect x="40" y="26" width="52" height="20" rx="9" fill="#151515"/>
-            <rect x="78" y="14" width="44" height="64" rx="12" fill="#101010"/>
-            <rect x="74" y="76" width="52" height="28" rx="6" fill="#1c1c1c"/>
-            <rect x="84" y="104" width="32" height="16" fill="#5c2e04"/>
-            <path d="M54 142Q54 118 84 118H116Q146 118 146 142V432Q146 462 116 462H84Q54 462 54 432Z" fill="url(#amb)"/>
-            <rect x="54" y="200" width="92" height="200" fill="#0a0a0a"/>
-            <rect x="54" y="200" width="92" height="200" fill="none" stroke="#d4af6a" stroke-width="2"/>
-            <text x="100" y="236" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="13" fill="#f0d9a0" letter-spacing="1.5">DRSTRANDZ</text>
-            <line x1="68" y1="248" x2="132" y2="248" stroke="#d4af6a" stroke-width="1"/>
-            <text x="100" y="278" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="21" fill="#d4af6a">GROWTH</text>
-            <text x="100" y="302" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="19" fill="#f5efe2">SCALP</text>
-            <text x="100" y="324" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="17" fill="#f5efe2">REFRESHER</text>
-            <path d="M82 350q18-16 36 0-18 12-36 0z" fill="#4fae7b"/>
-            <text x="100" y="384" text-anchor="middle" font-family="Jost,sans-serif" font-size="9" fill="#d4af6a" letter-spacing="1">8 FL OZ (236 mL)</text>
-            <rect x="64" y="130" width="9" height="320" rx="4" fill="#fff" opacity=".16"/>
-          </svg>
+          <img src="assets/growth-scalp-refresher.jpg" alt="Drstrandz Growth Scalp Refresher invigorating scalp treatment, 8 fl oz spray bottle" width="1100" height="1100" loading="lazy">
           <div class="shop-badges"><span>Cruelty free</span><span>Paraben free</span></div>
         </div>
         <div class="shop-info reveal">
